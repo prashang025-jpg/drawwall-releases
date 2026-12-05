@@ -1,0 +1,593 @@
+{
+"rev": 1,
+"starts": [
+[
+2083,
+1,
+2026,
+4,
+14
+],
+[
+2083,
+2,
+2026,
+5,
+15
+],
+[
+2083,
+3,
+2026,
+6,
+15
+],
+[
+2083,
+4,
+2026,
+7,
+17
+],
+[
+2083,
+5,
+2026,
+8,
+17
+],
+[
+2083,
+6,
+2026,
+9,
+17
+],
+[
+2083,
+7,
+2026,
+10,
+18
+],
+[
+2083,
+8,
+2026,
+11,
+17
+],
+[
+2083,
+9,
+2026,
+12,
+16
+],
+[
+2083,
+10,
+2027,
+1,
+15
+],
+[
+2083,
+11,
+2027,
+2,
+13
+],
+[
+2083,
+12,
+2027,
+3,
+15
+],
+[
+2084,
+1,
+2027,
+4,
+14
+]
+],
+"fests": [
+[
+2083,
+1,
+1,
+2,
+5,
+"\ud83c\udf8a",
+"Nepali New Year 2083",
+"Naya barsa ko shubhakamana! Happy New Year",
+"new clothes, sel roti and sweets, visit family and make plans"
+],
+[
+2083,
+1,
+4,
+1,
+6,
+"\ud83d\udc90",
+"Mata Tirtha Aunsi (Mother's Day)",
+"Aama lai maya! Happy Mother's Day",
+"see your mother's face and give her a gift"
+],
+[
+2083,
+1,
+18,
+1,
+6,
+"\u2638\ufe0f",
+"Buddha Jayanti",
+"Buddha Jayanti ko shubhakamana! Happy Buddha Jayanti",
+"light butter lamps and be kind to all"
+],
+[
+2083,
+2,
+15,
+1,
+6,
+"\ud83c\uddf3\ud83c\uddf5",
+"Ganatantra Diwas (Republic Day)",
+"Happy Republic Day of Nepal",
+"fly the flag of Nepal"
+],
+[
+2083,
+3,
+15,
+1,
+6,
+"\ud83c\udf3e",
+"Asar 15 (rice planting, dahi chiura)",
+"Asar pandra ko shubhakamana! Happy Asar 15",
+"eat dahi and chiura, play in the mud and plant rice"
+],
+[
+2083,
+4,
+13,
+1,
+6,
+"\ud83d\ude4f",
+"Guru Purnima",
+"Guru Purnima ko shubhakamana! Happy Guru Purnima",
+"thank your teachers and guides"
+],
+[
+2083,
+4,
+15,
+1,
+6,
+"\ud83c\udf5a",
+"Kheer Khane Din",
+"Happy Kheer Khane Din",
+"eat sweet kheer with the family"
+],
+[
+2083,
+5,
+1,
+1,
+6,
+"\ud83d\udc0d",
+"Nag Panchami",
+"Nag Panchami ko shubhakamana! Happy Nag Panchami",
+"put the Nag picture on the door and offer milk"
+],
+[
+2083,
+5,
+12,
+1,
+6,
+"\ud83c\udf80",
+"Janai Purnima and Rakshya Bandhan",
+"Janai Purnima ko shubhakamana! Happy Rakshya Bandhan",
+"tie the sacred thread and kwati soup, sisters tie rakhi"
+],
+[
+2083,
+5,
+13,
+1,
+6,
+"\ud83d\udc04",
+"Gai Jatra",
+"Gai Jatra ko shubhakamana! Happy Gai Jatra",
+"children dressed as cows, jokes and remembering loved ones"
+],
+[
+2083,
+5,
+19,
+1,
+6,
+"\ud83c\udfb6",
+"Krishna Janmashtami",
+"Krishna Janmashtami ko shubhakamana! Happy Janmashtami",
+"fast and sing bhajans for Krishna"
+],
+[
+2083,
+5,
+26,
+1,
+6,
+"\ud83d\udc68",
+"Kushe Aunsi (Father's Day)",
+"Buwa lai maya! Happy Father's Day",
+"see your father's face and give him a gift"
+],
+[
+2083,
+5,
+28,
+2,
+6,
+"\ud83d\udc83",
+"Teej (Dar Khane Din and Haritalika Teej)",
+"Teej ko shubhakamana! Happy Teej",
+"women wear red, dance, sing and fast; dar feast first"
+],
+[
+2083,
+6,
+3,
+1,
+6,
+"\ud83c\uddf3\ud83c\uddf5",
+"Sambidhan Diwas (Constitution Day)",
+"Happy Constitution Day of Nepal",
+"fly the flag of Nepal"
+],
+[
+2083,
+6,
+9,
+1,
+6,
+"\ud83c\udfad",
+"Indra Jatra",
+"Indra Jatra ko shubhakamana! Happy Indra Jatra",
+"masked dances and the chariot of Kumari in Kathmandu"
+],
+[
+2083,
+6,
+25,
+1,
+1,
+"\ud83e\ude81",
+"Ghatasthapana (Dashain begins)",
+"Dashain ko shubhakamana! Ghatasthapana today",
+"plant the jamara and start nine days of Navaratri"
+],
+[
+2083,
+6,
+26,
+5,
+1,
+"\ud83e\ude81",
+"Navaratri (Dashain days)",
+"Dashain ko shubhakamana! Happy Navaratri",
+"pray to Durga, water the jamara, fly kites"
+],
+[
+2083,
+6,
+31,
+1,
+1,
+"\ud83c\udf3a",
+"Phulpati (Dashain)",
+"Dashain ko shubhakamana! Happy Phulpati",
+"carry the phulpati home with music"
+],
+[
+2083,
+7,
+1,
+1,
+1,
+"\ud83e\ude81",
+"Maha Ashtami (Dashain)",
+"Dashain ko shubhakamana! Happy Maha Ashtami",
+"worship Durga, eat and visit the family"
+],
+[
+2083,
+7,
+2,
+1,
+1,
+"\ud83e\ude81",
+"Dashain",
+"Dashain ko shubhakamana! Happy Dashain",
+"new clothes, sel roti and kites"
+],
+[
+2083,
+7,
+3,
+1,
+1,
+"\ud83e\ude81",
+"Maha Navami (Dashain)",
+"Dashain ko shubhakamana! Happy Maha Navami",
+"worship tools and vehicles"
+],
+[
+2083,
+7,
+4,
+1,
+1,
+"\ud83e\ude81",
+"Vijaya Dashami (Dashain tika)",
+"Bijaya Dashami ko shubhakamana! Tika and jamara from the elders",
+"tika, jamara and blessings from the elders, feast and the bamboo swing"
+],
+[
+2083,
+7,
+5,
+3,
+1,
+"\ud83e\ude81",
+"Dashain tika days",
+"Dashain ko shubhakamana! Happy Dashain, visit the family",
+"visit relatives for tika, cards and kites"
+],
+[
+2083,
+7,
+8,
+1,
+1,
+"\ud83e\ude81",
+"Kojagrat Purnima (Dashain ends)",
+"Kojagrat Purnima ko shubhakamana! Happy Kojagrat",
+"worship Laxmi and stay up all night"
+],
+[
+2083,
+7,
+20,
+1,
+2,
+"\ud83d\udcb0",
+"Dhanteras (Tihar starts)",
+"Tihar ko shubhakamana! Happy Dhanteras",
+"buy something small of gold, silver or metal"
+],
+[
+2083,
+7,
+21,
+1,
+2,
+"\ud83d\udc26",
+"Kaag Tihar",
+"Tihar ko shubhakamana! Happy Kaag Tihar",
+"offer food to the crows"
+],
+[
+2083,
+7,
+22,
+1,
+2,
+"\ud83e\ude94",
+"Kukur Tihar and Laxmi Puja",
+"Tihar ko shubhakamana! Happy Laxmi Puja, light the diyas",
+"garland the dogs, light diyas, make rangoli and welcome Laxmi"
+],
+[
+2083,
+7,
+23,
+1,
+2,
+"\ud83d\udc04",
+"Gai Puja",
+"Tihar ko shubhakamana! Happy Gai Puja",
+"worship the cows; Deusi-Bhailo songs at night"
+],
+[
+2083,
+7,
+24,
+1,
+2,
+"\ud83d\udc02",
+"Govardhan Puja and Mha Puja",
+"Tihar ko shubhakamana! Happy Govardhan Puja and Mha Puja",
+"worship the ox; the Newar New Year"
+],
+[
+2083,
+7,
+25,
+1,
+2,
+"\ud83d\udc6b",
+"Bhai Tika",
+"Tihar ko shubhakamana! Happy Bhai Tika",
+"sisters put the seven-colour tika on their brothers"
+],
+[
+2083,
+7,
+29,
+1,
+6,
+"\u2600\ufe0f",
+"Chhath",
+"Chhath ko shubhakamana! Happy Chhath",
+"offer fruit to the rising and setting sun"
+],
+[
+2083,
+8,
+4,
+1,
+6,
+"\ud83c\udf3f",
+"Haribodhini Ekadashi (Tulsi Bibaha)",
+"Happy Haribodhini Ekadashi",
+"worship the tulsi plant"
+],
+[
+2083,
+8,
+28,
+1,
+6,
+"\ud83d\udc8d",
+"Bibaha Panchami",
+"Bibaha Panchami ko shubhakamana! Happy Bibaha Panchami",
+"remember the wedding of Ram and Sita"
+],
+[
+2083,
+9,
+9,
+1,
+6,
+"\ud83c\udf61",
+"Yomari Punhi (and Udhauli)",
+"Yomari Punhi ko shubhakamana! Happy Yomari Punhi",
+"eat sweet yomari at the end of the harvest"
+],
+[
+2083,
+9,
+15,
+1,
+6,
+"\ud83c\udf89",
+"Tamu Lhosar",
+"Tamu Lhosar ko shubhakamana! Happy Gurung New Year",
+"wear Gurung dress, dance the ghatu and share sel roti"
+],
+[
+2083,
+9,
+24,
+1,
+6,
+"\ud83c\udf89",
+"Tol Lhosar",
+"Tol Lhosar ko shubhakamana! Happy Lhosar",
+"greet each other with khada and tea"
+],
+[
+2083,
+10,
+1,
+1,
+6,
+"\ud83c\udf60",
+"Maghe Sankranti",
+"Maghe Sankranti ko shubhakamana! Happy Maghe Sankranti",
+"eat sweet potato, ghee, chaku and til ko laddu"
+],
+[
+2083,
+10,
+24,
+1,
+6,
+"\ud83c\udf89",
+"Sonam Lhosar",
+"Sonam Lhosar ko shubhakamana! Happy Tamang New Year",
+"wear Tamang dress, dance and share sweets"
+],
+[
+2083,
+10,
+28,
+1,
+6,
+"\ud83d\udcda",
+"Basanta Panchami (Saraswati Puja)",
+"Saraswati Puja ko shubhakamana! Happy Basanta Panchami",
+"spring begins, children write their first letters"
+],
+[
+2083,
+11,
+7,
+1,
+6,
+"\ud83c\uddf3\ud83c\uddf5",
+"Prajatantra Diwas (Democracy Day)",
+"Happy Democracy Day of Nepal",
+"fly the flag of Nepal"
+],
+[
+2083,
+11,
+22,
+1,
+6,
+"\ud83d\udd31",
+"Maha Shivaratri",
+"Maha Shivaratri ko shubhakamana! Happy Maha Shivaratri",
+"visit Shiva, light a fire and stay awake at night"
+],
+[
+2083,
+11,
+25,
+1,
+6,
+"\ud83c\udf89",
+"Gyalpo Lhosar",
+"Gyalpo Lhosar ko shubhakamana! Happy Sherpa New Year",
+"wear Sherpa dress, share khapse and drink tea"
+],
+[
+2083,
+12,
+7,
+2,
+6,
+"\ud83c\udf08",
+"Holi (Fagu Purnima)",
+"Holi ko shubhakamana! Happy Holi, play with colours",
+"play with colours and water, share sweets"
+],
+[
+2083,
+12,
+23,
+1,
+6,
+"\ud83d\udc0e",
+"Ghode Jatra",
+"Ghode Jatra ko shubhakamana! Happy Ghode Jatra",
+"horses race at Tundikhel"
+],
+[
+2084,
+1,
+1,
+2,
+5,
+"\ud83c\udf8a",
+"Nepali New Year 2084",
+"Naya barsa ko shubhakamana! Happy New Year 2084",
+"new clothes, sel roti and sweets, visit family and make plans"
+]
+]
+}
